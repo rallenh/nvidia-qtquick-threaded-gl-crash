@@ -1,0 +1,72 @@
+# 2026-12-06 sweep rtx4060laptop-620.85.02
+# GPU/driver/VBIOS: NVIDIA GeForce RTX 4060 Laptop GPU, 620.85.02, 95.07.40.40.40
+# NVRM version: NVIDIA UNIX Open Kernel Module for x86_64 620.85.02 Release Build (dvs-builder@U22-I3-AF04-12-5) Sun Nov 29 11:31:24 UTC 2026
+# kernel 7.3.7-200.fc44.x86_64; Fedora Linux 44 (Workstation Edition)
+# xorg-x11-server-Xorg 21.1.26-1.fc44; qt6-qtbase 6.11.2-3.fc44; qt6-qtdeclarative 6.11.2-3.fc44; plasma-workspace 6.7.6-0.fc44.2; 
+run 1: ok
+run 2: ok
+run 3: ok
+run 4: ok
+run 5: ok
+run 6: ok
+./run-repro.sh: line 11:  9772 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 7: exit 139 qml: REPRO: start effect none panels 20 period 700
+run 8: ok
+run 9: ok
+run 10: ok
+RESULT loop=threaded backend=opengl effect=none panels=20 period=700: 1 crashes / 10 runs
+run 1: ok
+./run-repro.sh: line 11: 10472 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 2: exit 139 qml: REPRO: start effect layer panels 20 period 700
+run 3: ok
+run 4: ok
+run 5: ok
+run 6: ok
+run 7: ok
+run 8: ok
+run 9: ok
+./run-repro.sh: line 11: 11351 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 10: exit 139 qml: REPRO: start effect layer panels 20 period 700
+RESULT loop=threaded backend=opengl effect=layer panels=20 period=700: 2 crashes / 10 runs
+./run-repro.sh: line 11: 12477 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 1: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 12576 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 2: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 12671 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 3: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 12798 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 4: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 12896 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 5: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 12972 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 6: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 13161 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 7: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 13283 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 8: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 13363 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 9: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+./run-repro.sh: line 11: 13509 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 10: exit 139 qml: REPRO: start effect dropshadow panels 20 period 700
+RESULT loop=threaded backend=opengl effect=dropshadow panels=20 period=700: 10 crashes / 10 runs
+./run-repro.sh: line 11: 13613 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 1: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 13723 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 2: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 13829 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 3: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 13964 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 4: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14039 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 5: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14186 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 6: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14304 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 7: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14430 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 8: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14573 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 9: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+./run-repro.sh: line 11: 14720 Segmentation fault         QSG_RENDER_LOOP=${QSG_RENDER_LOOP:-threaded} QSG_RHI_BACKEND=${QSG_RHI_BACKEND:-opengl} QT_FORCE_STDERR_LOGGING=1 timeout 120 "$qml" repro.qml -- --REPRO_EFFECT=$effect --REPRO_PANELS=$panels --REPRO_PERIOD=$period > /dev/null 2> run.err
+run 10: exit 139 qml: REPRO: start effect multieffect panels 20 period 700
+RESULT loop=threaded backend=opengl effect=multieffect panels=20 period=700: 10 crashes / 10 runs

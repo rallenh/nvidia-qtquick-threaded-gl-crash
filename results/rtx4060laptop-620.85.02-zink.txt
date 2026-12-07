@@ -1,0 +1,16 @@
+# 2026-12-06 sweep rtx4060laptop-620.85.02
+# GPU/driver/VBIOS: NVIDIA GeForce RTX 4060 Laptop GPU, 620.85.02, 95.07.40.40.40
+# NVRM version: NVIDIA UNIX Open Kernel Module for x86_64 620.85.02 Release Build (dvs-builder@U22-I3-AF04-12-5) Sun Nov 29 11:31:24 UTC 2026
+# kernel 7.3.7-200.fc44.x86_64; Fedora Linux 44 (Workstation Edition)
+# xorg-x11-server-Xorg 21.1.26-1.fc44; qt6-qtbase 6.11.2-3.fc44; qt6-qtdeclarative 6.11.2-3.fc44; plasma-workspace 6.7.6-0.fc44.2; 
+run 1: ok
+run 2: ok
+run 3: ok
+run 4: ok
+run 5: ok
+run 6: ok
+run 7: ok
+run 8: ok
+run 9: ok
+run 10: ok
+RESULT loop=threaded backend=opengl effect=multieffect panels=20 period=700: 0 crashes / 10 runs

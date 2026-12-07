@@ -1,0 +1,23 @@
+# 2026-12-06 sweep rtx5060ti-620.85.02
+# GPU/driver/VBIOS: NVIDIA GeForce RTX 5060 Ti, 620.85.02, 98.06.39.40.B2
+# NVRM version: NVIDIA UNIX Open Kernel Module for x86_64 620.85.02 Release Build (dvs-builder@U22-I3-AF04-12-5) Sun Nov 29 11:31:24 UTC 2026
+# kernel 7.3.7-200.fc44.x86_64; Fedora Linux 44 (Workstation Edition)
+# xorg-x11-server-Xorg 21.1.26-1.fc44; qt6-qtbase 6.11.2-3.fc44; qt6-qtdeclarative 6.11.2-3.fc44; plasma-workspace 6.7.6-0.fc44.2; 
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 8
+./driver-sweep.sh: line 15: 107488 Segmentation fault         (core dumped) ./glx/glx-repro 12 2000 8 1 0 0 8 2>&1
+recipe run 1: exit 139
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 8
+./driver-sweep.sh: line 15: 107527 Segmentation fault         (core dumped) ./glx/glx-repro 12 2000 8 1 0 0 8 2>&1
+recipe run 2: exit 139
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 8
+./driver-sweep.sh: line 15: 107658 Segmentation fault         (core dumped) ./glx/glx-repro 12 2000 8 1 0 0 8 2>&1
+recipe run 3: exit 139
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 0
+glx-repro: no crash: 593 frames, 242 create/destroy cycles
+control (no pbuffer) run 1: exit 0
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 0
+glx-repro: no crash: 675 frames, 296 create/destroy cycles
+control (no pbuffer) run 2: exit 0
+glx-repro: NVIDIA Corporation | 1.4 | 12 s, destroyer sleep 2000 us, 8 buffers/frame, destroyer mode 1, shared display, effect 0, qt-like 0
+glx-repro: no crash: 653 frames, 297 create/destroy cycles
+control (no pbuffer) run 3: exit 0
